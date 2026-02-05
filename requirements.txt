@@ -1,0 +1,7 @@
+mcp
+pydantic
+PyPDF2
+python-docx
+pandas
+openpyxl
+fpdf
