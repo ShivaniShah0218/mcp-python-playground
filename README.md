@@ -55,15 +55,8 @@ The server registers the `read_file` tool:
 
 ````````
 
-3. Restart the server.
-
 Consider centralizing the extension -> handler mapping if you plan to add many formats.
 
-## Security & Production Notes
-
-- The current server accepts arbitrary file paths. Restrict access to a sandbox/whitelist or validate user-supplied paths before use.
-- stdio transport is convenient for local subprocess usage and testing. For production, consider running the MCP server under a supervised process or exposing a secure transport (e.g., an authenticated HTTP endpoint ora secured socket).
-- Run the server under a proper process manager and avoid running as an elevated user.
 
 ## Troubleshooting
 
